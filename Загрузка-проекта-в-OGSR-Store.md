@@ -1,4 +1,4 @@
-# Публикация файлов проекта через [>>OGSR Store Uploader<<](https://github.com/OGSR/OGSR-STORE-Mods-list/releases/download/Launcher/OGSR.Store.Uploader.Gui.exe)
+# Публикация файлов проекта через [**OGSR Store Uploader**](https://github.com/OGSR/OGSR-STORE-Mods-list/releases/download/Launcher/OGSR.Store.Uploader.Gui.exe)
 
 Это инструкция для человека, который впервые готовит файлы и публикует их через GitHub. Здесь разбираются две разные вещи:
 
@@ -222,7 +222,3 @@
 3. На странице GitHub Release удалите только asset `index.json`. Не удаляйте сам Release.
 4. Откройте GUI-загрузчик, укажите те же папку, репозиторий и тег, затем нажмите **Загрузить в GitHub**.
 5. Uploader отправит файлы из локального списка и создаст новый `index.json`.
-
-## Отдельно: загрузка обновления лаунчера
-
-Для бинарника лаунчера используется другой BAT — `upload-launcher.bat` — и Release `Launcher` в репозитории `I-AmDead/Mods_list`. Это отдельный сценарий: перед ним нужно собрать Launcher и uploader командами публикации, и положить актуальный `launcher_release\index.json` рядом с `OGSR_Launcher.exe`. Не используйте эту процедуру для игровых файлов. Описание настройки проектов есть в [README](../README.md).
