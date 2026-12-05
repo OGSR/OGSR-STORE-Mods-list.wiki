@@ -104,8 +104,6 @@
 
 Скопированный токен позже вставьте в поле **Токен GitHub** в окне загрузчика. Поле скрывает символы точками. Загрузчик не записывает токен в файлы проекта; после закрытия окна введённое значение пропадёт.
 
-Если репозиторием управляет организация, перед использованием токена может понадобиться одобрение организации или авторизация через SSO.
-
 Для Release assets нужен уровень доступа `Contents: Read and write`. При создании токена сверяйтесь с актуальными [документами GitHub по fine-grained tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) и [правам для Release assets](https://docs.github.com/en/rest/releases/assets).
 
 ## Шаг 3. Соберите папку для публикации
